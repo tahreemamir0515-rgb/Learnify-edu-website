@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcom to Learnify!</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Slab:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+<header>
+    <div class="header-container">
+    <div class="logo">Learn<span>ify</span></div>
+    <div class="mobile-toggle" id="mobileToggle">
+        <i class="fas fa-bars"></i>
+    </div>
+    <nav id="mainNav">
+        <ul>
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#teachers">Teachers</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#" class="btn">Enroll Now</a></li>
+        </ul>
+    </nav>
+    </div>
+</header>
+
+<!-- Hero Slider -->
+<section class="hero">
+    <div class="hero-slider">
+        <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');">
+            <div class="slide-content">
+            <h1>Learn From The Best Educators</h1>
+            <p>Join thousands of students worldwide who are advancing their careers with our comprehensive courses and expert instructors.</p>
+            <a href="#courses" class="btn">Explore Courses</a>
+            <a href="#contact" class="btn btn-accent">Contact Us</a>
+            </div>
+        </div>
+        <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2071&q=80');">
+            <div class="slide-content">
+            <h1>Interactive Learning Experience</h1>
+            <p>Our platform offers engaging, hands-on learning with real-world projects and personalized feedback from industry experts.</p>
+            <a href="#courses" class="btn">Start Learning</a>
+            <a href="#events" class="btn btn-accent">View Events</a>
+            </div>
+        </div>
+        <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');">
+            <div class="slide-content">
+            <h1>Join Our Global Community</h1>
+            <p>Connect with learners from around the world, participate in discussions, and expand your professional network.</p>
+            <a href="#teachers" class="btn">Meet Instructors</a>
+            <a href="#contact" class="btn btn-accent">Get In Touch</a>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <div class="slider-dot active" data-index="0"></div>
+            <div class="slider-dot" data-index="1"></div>
+            <div class="slider-dot" data-index="2"></div>
+        </div>
+    </div>
+</section>
+
+<!-- Courses Section -->
+<section id="courses" class="courses">
+    <div class="container">
+
+        <div class="section-header">
+        <h2>Our Popular Courses</h2>
+        <p>Choose from a wide range of courses designed to help you achieve your career goals</p>
+        </div>
+    <div class="courses-grid">
+        <div class="course-card">
+
+        <div class="course-img" style="background-image: url('https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80');"></div>
+        <div class="course-content">
+        <h3>Full Stack Web Development</h3>
+        <p class="instructor">By Dr. Sarah Johnson</p>
+        <p class="price">$199.99</p>
+        <p>Master both front-end and back-end development with this comprehensive course.</p>
+        </div>
+        <div class="course-details">
+            <ul>
+                <li><i class="fas fa-check"></i> HTML5, CSS3, JavaScript</li>
+                <li><i class="fas fa-check"></i> React.js & Node.js</li>
+                <li><i class="fas fa-check"></i> MongoDB & Express.js</li>
+                <li><i class="fas fa-check"></i> REST APIs & Authentication</li>
+                <li><i class="fas fa-check"></i> Deployment & DevOps Basics</li>
+            </ul>
+            <a href="#" class="btn">Enroll Now</a>
+        </div>
+        </div>
+        <div class="course-card">
+        <div class="course-img" style="background-image: url('https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');"></div>
+        <div class="course-content">
+                <h3>Data Science & Machine Learning</h3>
+                <p class="instructor">By Prof. Michael Chen</p>
+                <p class="price">$249.99</p>
+                <p>Learn to extract insights from data and build predictive models.</p>
+        </div>
+        <div class="course-details">
+            <ul>
+                <li><i class="fas fa-check"></i> Python for Data Science</li>
+                <li><i class="fas fa-check"></i> Statistics & Probability</li>
+                <li><i class="fas fa-check"></i> Machine Learning Algorithms</li>
+                <li><i class="fas fa-check"></i> Data Visualization</li>
+                <li><i class="fas fa-check"></i> Real-world Projects</li>
+            </ul>
+            <a href="#" class="btn">Enroll Now</a>
+        </div>
+        </div>
+        <div class="course-card">
+        <div class="course-img" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2015&q=80');"></div>
+        <div class="course-content">
+                <h3>Digital Marketing Mastery</h3>
+                <p class="instructor">By Emily Rodriguez</p>
+                <p class="price">$149.99</p>
+                <p>Learn to create effective digital marketing campaigns across all platforms.</p>
+        </div>
+        <div class="course-details">
+            <ul>
+                <li><i class="fas fa-check"></i> SEO & Content Marketing</li>
+                <li><i class="fas fa-check"></i> Social Media Strategies</li>
+                <li><i class="fas fa-check"></i> Google Ads & Analytics</li>
+                <li><i class="fas fa-check"></i> Email Marketing</li>
+                <li><i class="fas fa-check"></i> Marketing Automation</li>
+            </ul>
+            <a href="#" class="btn">Enroll Now</a>
+        </div>
+        </div>
+    </div>
+    </div>
+</section>
+
+<!-- Teachers Section -->
+<section id="teachers" class="teachers">
+    <div class="container">
+
+        <div class="section-header">
+        <h2>Our Expert Instructors</h2>
+        <p>Learn from industry professionals with years of teaching and practical experience</p>
+        </div>
+
+        <div class="teachers-grid">
+        <div class="teacher-card">
+        <div class="teacher-img" style="background-image: url('https://www.topwebdesignschools.org/wp-content/uploads/2013/07/Lead.jpg');"></div>
+        <div class="teacher-info">
+                <h3>Prof. Michael Chen</h3>
+                <p>Web Development Expert</p>
+                <p>20+ years experience in full stack development and teaching.</p>
+        </div>
+        </div>
+        <div class="teacher-card">
+                <div class="teacher-img" style="background-image: url('https://media.licdn.com/dms/image/v2/D5603AQHINfUGStmRAg/profile-displayphoto-scale_200_200/B56ZjUGGvBIEAY-/0/1755905027578?e=2147483647&v=beta&t=czaSllD7hrd61ltNy79q27qub-n5FSkm9vDqANU3618');"></div>
+                <div class="teacher-info">
+                <h3>Randy Lao</h3>
+                <p>Data Science Specialist</p>
+                <p>PhD in Computer Science with focus on ML algorithms.</p>
+                </div>
+        </div>
+        <div class="teacher-card">
+                <div class="teacher-img" style="background-image: url('https://landingi.com/wp-content/uploads/2024/11/j-baer-optimized.webp');"></div>
+                <div class="teacher-info">
+                <h3>Jay Baer</h3>
+                <p>Digital Marketing Expert</p>
+                <p>Helped 500+ businesses improve their online presence.</p>
+                </div>
+        </div>
+        <div class="teacher-card">
+                <div class="teacher-img" style="background-image: url('https://pps.services.adobe.com/api/profile/39B5686B52F63CF50A490D4D@AdobeID/image/df7ff7e2-f4a8-4652-8cb4-6e647d42860a/276');"></div>
+                <div class="teacher-info">
+                <h3>Gil Huybrecht</h3>
+                <p>UI/UX Design Expert</p>
+                <p>Former lead designer at tech companies with award-winning portfolios.</p>
+                </div>
+        </div>
+        </div>
+    </div>
+</section>
+
+<!-- Events Calendar -->
+<section id="events" class="events">
+    <div class="container">
+
+        <div class="section-header">
+        <h2>Upcoming Events</h2>
+        <p>Join our live sessions and networking events</p>
+        </div>
+        
+        <div class="calendar-container">
+        <div class="calendar-header">
+        <h3 id="currentMonth">January 2024</h3>
+        <div>
+                <button id="prevMonth"><i class="fas fa-chevron-left"></i> Previous</button>
+                <button id="todayBtn">Today</button>
+                <button id="nextMonth">Next <i class="fas fa-chevron-right"></i></button>
+        </div>
+        </div>
+        <div class="calendar-weekdays">
+        <div>Sun</div>
+        <div>Mon</div>
+        <div>Tue</div>
+        <div>Wed</div>
+        <div>Thu</div>
+        <div>Fri</div>
+        <div>Sat</div>
+        </div>
+        <div class="calendar-days" id="calendarDays">
+
+        </div>
+        <div class="event-details" id="eventDetails">
+        <h3>Events on <span id="selectedDate">January 15, 2024</span></h3>
+        <div id="eventsList">
+
+        </div>
+        </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer id="contact">
+    <div class="container">
+
+        <div class="footer-content">
+        <div class="footer-col">
+        <h3>Learnify Academy</h3>
+        <p>We provide world-class education to help you achieve your career goals. Join our community of learners today.</p>
+        <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+        </div>
+        <div class="footer-col">
+        <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#teachers">Instructors</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#">About Us</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+        <h3>Popular Courses</h3>
+            <ul>
+                <li><a href="#">Web Development</a></li>
+                <li><a href="#">Data Science</a></li>
+                <li><a href="#">Digital Marketing</a></li>
+                <li><a href="#">UI/UX Design</a></li>
+                <li><a href="#">Business Analytics</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+        <p>Subscribe to get updates on new courses, events, and educational resources.</p>
+
+        <div class="newsletter-form">
+                <input type="email" id="newsletterEmail" placeholder="Your email address">
+                <button class="btn" id="subscribeBtn">Subscribe</button>
+        </div>
+        </div>
+        </div>
+
+        <div class="footer-bottom">
+        <p>&copy; 2024 Leranify Academy. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #e74c3c;"></i> for education</p>
+    <p style="margin-top: 10px; font-size: 0.9rem; color: rgba(255,255,255,0.7);">Note: Each student must design their own layout separately (two different designs). This is Design 1.</p>    
+    </div>
+    </div>
+    <div class="back-to-top" id="backToTop">
+            
+        <div class="fas fa-arrow-up"></i>
+    </div>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
